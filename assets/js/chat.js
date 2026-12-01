@@ -271,6 +271,16 @@ class AIChat {
             return;
         }
 
+        const messageIndex = this.messages.filter((m) => m.role === 'user').length + 1;
+        const pagePath = window.location.pathname;
+        if (window.siteAnalytics && typeof window.siteAnalytics.trackEvent === 'function') {
+            window.siteAnalytics.trackEvent('ai_chat_query', {
+                query_length: message.length,
+                message_index: messageIndex,
+                page_path: pagePath
+            });
+        }
+
         this.hideSuggestions();
         this.incrementQueryCount();
 
@@ -281,6 +291,7 @@ class AIChat {
         input.value = '';
 
         this.setLoading(true);
+        const startedAt = (window.performance && performance.now) ? performance.now() : Date.now();
 
         try {
             let responseText;
@@ -325,6 +336,7 @@ class AIChat {
                 responseText += '\n\n---\n\nP.S. You\'ve hit your chat limit for the day. Feel free to email tfarrell01@gmail.com with any other questions!';
             }
 
+            this.trackChatResponse('success', startedAt, messageIndex, pagePath);
             await this.streamResponse(responseText);
 
             if (atLimit) {
@@ -333,10 +345,25 @@ class AIChat {
 
         } catch (error) {
             console.error('Chat error:', error);
+            this.trackChatResponse('error', startedAt, messageIndex, pagePath);
             this.showError(error.message || 'An unexpected error occurred. Please try again.');
         } finally {
             this.setLoading(false);
         }
+    }
+
+    trackChatResponse(status, startedAt, messageIndex, pagePath) {
+        if (!(window.siteAnalytics && typeof window.siteAnalytics.trackEvent === 'function')) {
+            return;
+        }
+
+        const now = (window.performance && performance.now) ? performance.now() : Date.now();
+        window.siteAnalytics.trackEvent('ai_chat_response', {
+            status,
+            latency_ms: Math.round(now - startedAt),
+            message_index: messageIndex,
+            page_path: pagePath
+        });
     }
 
     addMessage(role, content) {

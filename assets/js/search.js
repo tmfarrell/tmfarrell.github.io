@@ -174,6 +174,10 @@ class SemanticSearch {
         const query = document.getElementById('search-query').value.trim();
         if (!query) return;
 
+        if (window.siteAnalytics && typeof window.siteAnalytics.trackEvent === 'function') {
+            window.siteAnalytics.trackEvent('search', { search_term: query });
+        }
+
         this.setLoading(true);
         this.hideSuggestions();
         this.clearResults();
