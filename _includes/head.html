@@ -7,6 +7,10 @@
 
   {%- seo -%}
   {%- feed_meta -%}
+  {%- if page.robots -%}
+  <meta name="robots" content="{{ page.robots }}">
+  {%- endif -%}
+  {%- include structured-data.html -%}
 
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">

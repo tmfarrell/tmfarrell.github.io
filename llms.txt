@@ -1,0 +1,36 @@
+---
+layout: none
+permalink: /llms.txt
+---
+# Tim Farrell
+
+> {{ site.description | normalize_whitespace }}
+
+## Pages
+
+- [About]({{ "/" | absolute_url }}): {{ site.description | normalize_whitespace }}
+- [Writing]({{ "/writing/" | absolute_url }}): Writing on product, data, AI, and bio/health.
+- [Reading]({{ "/reading/" | absolute_url }}): Notes on books and articles.
+- [Portfolio]({{ "/building/" | absolute_url }}): Projects at the intersection of bio/health and data/AI.
+- [Resume]({{ "/resume/" | absolute_url }}): Senior Product Manager specializing in data, AI, and ML products for bio, health, and medicine.
+
+## Writing
+
+{% assign writing_posts = site.categories.writing | sort: "date" | reverse %}
+{% for post in writing_posts -%}
+- [{{ post.title | strip }}]({{ post.url | absolute_url }}): {{ post.excerpt | strip_html | normalize_whitespace | truncate: 140 }}
+{% endfor %}
+
+## Reading
+
+{% assign reading_posts = site.categories.reading | sort: "date" | reverse %}
+{% for post in reading_posts -%}
+- [{{ post.title | strip }}]({{ post.url | absolute_url }}): {{ post.excerpt | strip_html | normalize_whitespace | truncate: 140 }}
+{% endfor %}
+
+## Portfolio
+
+{% assign visible_portfolio = site.data.portfolio | where_exp: "item", "item.hidden != true" | sort: "date" | reverse %}
+{% for item in visible_portfolio -%}
+- [{{ item.title | strip }}]({{ item.link | absolute_url }}){% if item.org %} ({{ item.org }}){% endif %}: {{ item.description | normalize_whitespace }}
+{% endfor %}

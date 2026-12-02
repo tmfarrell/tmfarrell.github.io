@@ -44,7 +44,7 @@ A project can be defined simply as a set of tasks completed by a deadline, or ac
 
 Think of projects like constructing a new home, a very common project where tasks have to be completed in a certain sequence--first the foundation, then the structure, then plumbing, electrical, walls, etc--and there's a target deadline.
 
-<img src="/assets/img/project.png"
+<img src="/assets/img/project.png" alt="Diagram of a linear project sequence, like building a house in stages toward a deadline"
      style="display: block; margin-left: auto; margin-right: auto; width: 75%;" />
 
 In other words, project management is all about managing the execution a set of pre-defined tasks and, in particular, managing _how fast you execute those tasks_. The more ahead of schedule a project is, the better. So project success (**\\(J\\)**) is proportional to \\(\frac{1}{time}\\).
@@ -64,14 +64,14 @@ In contrast, products are goods or services that provide value to customers in a
 
 Continuing with the new home construction analogy: a product is not any individual delivered home but the consistent value of all delivered homes. So the components of the product are not deliveries but instead (a) blueprints of the home (design), (b) the construction process (engineering) and (c) the economics of materials, labor and pricing (business). Collectively that's "the product". 
 
-<img src="/assets/img/product_1.png"
+<img src="/assets/img/product_1.png" alt="Diagram of a product as the combination of design, engineering, and business"
      style="display: block; margin-left: auto; margin-right: auto; width: 75%;" />
 
 Those 3 types of product components can then be mapped one-to-one to the management of products, which is the process of: (a) producing designs that create new types of value for customers (design), (b) developing processes that construct goods or services from those designs on a repeatable, consistent basis (engineering) and (c) ensuring those goods or services have attractive economics (business). 
 
 However, another noteable difference between products and projects is that products persist and must be improved _over long periods of time_. They don't have deadlines. Instead, they are about providing the most **value to customers over as long as a time as possible**, since the purpose of business is to survive and thrive (i.e. be high value) for as long as possible. 
 
-<img src="/assets/img/product_2.png"
+<img src="/assets/img/product_2.png" alt="Diagram of a product delivering customer value over a long time horizon"
      style="display: block; margin-left: auto; margin-right: auto; width: 75%;" />
 
 So the higher the value for customers and businesses, the better the product. Product success (**\\(D\\)**) then is more proportional to \\(value\\) than to \\(time\\).
@@ -91,14 +91,14 @@ As a result, the principles of project management involve things like schedules,
 
 Project processes are linear, like a tree, with value being delivered at the end. Think: Gantt charts.  
 
-<img src="/assets/img/project_shape.png"
+<img src="/assets/img/project_shape.png" alt="Tree-shaped diagram of a linear project process, with value delivered at the end"
      style="display: block; margin-left: auto; margin-right: auto; width: 75%;" />
 
 The principles of product management, on the other hand, involve things like experimentation, iteration, feedback loops and importance over urgency. 
 
 Product processes are cyclic, iterative, high leverage and focused on constant improvement, with increasing levels of value being achieved at each iteration. Think: iterative cycles.
 
-<img src="/assets/img/product_shape.png"
+<img src="/assets/img/product_shape.png" alt="Cyclic diagram of an iterative product process with value increasing each cycle"
      style="display: block; margin-left: auto; margin-right: auto; width: 75%;" />
 
 ## Project or Product? 
@@ -127,10 +127,10 @@ This is depicted nicely in the following figures from the book [The Right It](/r
 
 <div class="row">
   <div class="column">
-    <img src="/assets/img/the_right_it_2.png" />
+    <img src="/assets/img/the_right_it_2.png" alt="Product-search diagram of an environment with no viable success space" />
   </div>
   <div class="column">
-    <img src="/assets/img/the_right_it_1.png" /> 
+    <img src="/assets/img/the_right_it_1.png" alt="Product-search diagram in which a search finds a valuable niche" /> 
   </div>
  </div>
 

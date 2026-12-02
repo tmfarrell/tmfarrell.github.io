@@ -1,5 +1,6 @@
 ---
 layout: null
+sitemap: false
 ---
 [
 {
@@ -177,10 +178,11 @@ layout: null
   "category": "skills",
   "date": "2026-01-01"
 }
-{%- if site.data.portfolio.size > 0 -%}
+{%- assign visible_portfolio = site.data.portfolio | where_exp: "item", "item.hidden != true" -%}
+{%- if visible_portfolio.size > 0 -%}
 ,
 {%- endif -%}
-{%- for item in site.data.portfolio -%}
+{%- for item in visible_portfolio -%}
   {%- assign item_year = item.date | date: "%Y" | plus: 0 -%}
   {%- assign content = item.description -%}
   {%- if item_year < 2019 -%}
