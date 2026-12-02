@@ -274,11 +274,15 @@ class AIChat {
         const messageIndex = this.messages.filter((m) => m.role === 'user').length + 1;
         const pagePath = window.location.pathname;
         if (window.siteAnalytics && typeof window.siteAnalytics.trackEvent === 'function') {
-            window.siteAnalytics.trackEvent('ai_chat_query', {
+            const params = {
                 query_length: message.length,
                 message_index: messageIndex,
                 page_path: pagePath
-            });
+            };
+            if (messageIndex === 1 && typeof window.siteAnalytics.redactQueryText === 'function') {
+                params.query_text = window.siteAnalytics.redactQueryText(message);
+            }
+            window.siteAnalytics.trackEvent('ai_chat_query', params);
         }
 
         this.hideSuggestions();
