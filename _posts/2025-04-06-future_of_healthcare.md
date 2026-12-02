@@ -23,42 +23,42 @@ Healthcare is moving from hospitals to homes.
 
 Telemedicine exploded due to COVID and usage has stayed high since. McKinsey estimated telehealth utilization is at least 30X higher than pre-pandemic levels.
 
-<img src="/assets/img/telehealth_mckinsey.png"
+<img src="/assets/img/telehealth_mckinsey.png" alt="McKinsey chart showing telehealth utilization remaining far above pre-pandemic levels"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" />
 
 Google Trends shows this trend has probably continued now 5+ years later. 
 
-<img src="/assets/img/telemedicine_google.png"
+<img src="/assets/img/telemedicine_google.png" alt="Google Trends chart showing continued interest in telemedicine years after the pandemic"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" />
 
 ## The future of healthcare is **high frequency**
 
 Remote patient monitoring is gaining traction.
 
-<img src="/assets/img/rpm_pubmed.png"
+<img src="/assets/img/rpm_pubmed.png" alt="PubMed trend chart on remote patient monitoring research"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" /> 
 
-<img src="/assets/img/rpm_google.png"
+<img src="/assets/img/rpm_google.png" alt="Google Trends chart on remote patient monitoring"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" /> 
 
 Why? It's way cheaper. It costs way less to collect basic health/ bio metrics remotely, rather than requiring patients to visit a physical site. 
 
 Physical healthcare sites--and the administrative bloat that comes with them--have been the biggest cost driver for US healthcare in recent years.
 
-<img src="/assets/img/healthcare_admin_waste_1.jpg"
+<img src="/assets/img/healthcare_admin_waste_1.jpg" alt="Chart on administrative cost as a driver of US healthcare spending"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" /> 
 
-<img src="/assets/img/healthcare_admin_waste_2.jpg"
+<img src="/assets/img/healthcare_admin_waste_2.jpg" alt="Second chart on administrative waste in US healthcare spending"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" />
 
 Continuous health monitoring using wearables like Apple Watch, Oura Ring and Whoop are also accelerating this trend. 
 
 Consumers are measuring their health in ways that were impossible 5-10 years ago. (The consumerization of healthcare is a related trend I'll leave for another post.)
 
-<img src="/assets/img/apple_watch.png"
+<img src="/assets/img/apple_watch.png" alt="Screenshot or photo of Apple Watch health-measurement features"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" />
 
-<img src="/assets/img/oura_v_whoop.png"
+<img src="/assets/img/oura_v_whoop.png" alt="Comparison of Oura and Whoop consumer health-tracking products"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" />
 
 Inevitably, these devices will get more "clinical" by allowing medical professionals to harness their data and help monitor their patients more continuously. 
@@ -71,7 +71,7 @@ You can already see this happening in the consumer wearable market with their sl
 
 On the clinical side, the literature on AI in medicine is also steadily growing.
 
-<img src="/assets/img/ai_medicine_pubmed.png"
+<img src="/assets/img/ai_medicine_pubmed.png" alt="PubMed trend chart showing growth in literature on AI in medicine"
 	style="display: block; margin-left: auto; margin-right: auto; width: 80%; border:1px solid #D3D3D3" /> 
 
 And these aren't just research papers. Last year, Eric Topol reviewed and highlighted the many ways data and AI are already starting to transform healthcare (see ["Medical Forecasting"](https://www.science.org/doi/10.1126/science.adp7977)). 

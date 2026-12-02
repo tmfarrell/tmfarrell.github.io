@@ -1,0 +1,55 @@
+---
+layout: none
+permalink: /llms-full.txt
+sitemap: false
+---
+# Tim Farrell
+
+> {{ site.description | normalize_whitespace }}
+
+This file expands the writing and reading lists in /llms.txt with longer excerpts. Hidden or unpublished work is not included.
+
+## Pages
+
+- [About]({{ "/" | absolute_url }}): {{ site.description | normalize_whitespace }}
+- [Writing]({{ "/writing/" | absolute_url }}): Writing on product, data, AI, and bio/health.
+- [Reading]({{ "/reading/" | absolute_url }}): Notes on books and articles.
+- [Portfolio]({{ "/building/" | absolute_url }}): Projects at the intersection of bio/health and data/AI.
+- [Resume]({{ "/resume/" | absolute_url }}): Senior Product Manager specializing in data, AI, and ML products for bio, health, and medicine.
+- [All writing]({{ "/archive/" | absolute_url }}): Full writing archive.
+- [All reading]({{ "/reading/archive/" | absolute_url }}): Full reading-notes archive.
+- [All projects]({{ "/building/archive/" | absolute_url }}): Full portfolio archive.
+
+## Writing
+
+{% assign writing_posts = site.categories.writing | sort: "date" | reverse %}
+{% for post in writing_posts %}
+### [{{ post.title | strip }}]({{ post.url | absolute_url }})
+
+{{ post.date | date: "%Y-%m-%d" }}
+
+{{ post.excerpt | strip_html | normalize_whitespace | truncate: 400 }}
+
+{% endfor %}
+## Reading
+
+{% assign reading_posts = site.categories.reading | sort: "date" | reverse %}
+{% for post in reading_posts %}
+### [{{ post.title | strip }}]({{ post.url | absolute_url }})
+
+{{ post.date | date: "%Y-%m-%d" }}
+
+{{ post.excerpt | strip_html | normalize_whitespace | truncate: 400 }}
+
+{% endfor %}
+## Portfolio
+
+{% assign visible_portfolio = site.data.portfolio | where_exp: "item", "item.hidden != true" | sort: "date" | reverse %}
+{% for item in visible_portfolio %}
+### [{{ item.title | strip }}]({{ item.link | absolute_url }})
+
+{% if item.org %}{{ item.org }} · {% endif %}{{ item.date | date: "%Y-%m" }}
+
+{{ item.description | normalize_whitespace }}
+
+{% endfor %}

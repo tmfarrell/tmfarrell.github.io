@@ -1,12 +1,15 @@
 # Setup
 title:               Tim Farrell
-tagline:             bio/ health &nbsp; x &nbsp; data/ AI
-description:         bio/ health &nbsp; x &nbsp; data/ AI
+tagline:             bio/health × data/AI
+description:         >-
+  Product builder and leader in bio/healthtech. A collection of things
+  Tim Farrell has read, written, and built at the intersection of data, AI, and medicine.
 url:                 https://tmfarrell.github.io
 baseurl:             ''
 # paginate: 5  # Using show-more pattern; uncomment for index pagination
 permalink:           pretty
 markdown:            kramdown
+lang:                en
 
 # Theme
 remote_theme:        riggraz/no-style-please
@@ -25,16 +28,40 @@ author:
   url:               https://twitter.com/tfarrell01
   email:             tfarrell01@gmail.com
 
-# Plugins
+# jekyll-seo-tag
+logo:                /public/apple-touch-icon-precomposed.png
+twitter:
+  username:          tfarrell01
+  card:              summary_large_image
+social:
+  name:              Tim Farrell
+  links:
+    - https://twitter.com/tfarrell01
+    - https://www.linkedin.com/in/tfarrell01
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og-default.png
+  # Keep the sitemap to HTML pages; PDFs remain downloadable from portfolio links
+  # but interview-talk and other static assets are not advertised to crawlers.
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
+
+# Plugins (GitHub Pages whitelist only)
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 # Custom vars
 version:             1.0.0
 
 exclude: [
   "docs/", ".well-known/", ".github/",  "indexer/", ".claude/", ".cursor/", "scripts/", "vendor/",
-   ".env", "README.md", "LICENSE.md", "Makefile", "_data/talks.yaml", "_data/analyses.yaml", 
+   ".env", "README.md", "LICENSE.md", "Makefile", "_data/talks.yaml", "_data/analyses.yaml",
    "tmfarrell-github-io.conda_env.yml", "opencode.json",  "token.json"
 ]

@@ -19,7 +19,7 @@ And it seems like this is the default mode strategy is talked about in general. 
 
 A more simple, but no less effective, approach could be to focus on the "Benchmarking" step highlighted in the article. 
 
-<img src="/assets/img/life_satisfaction_benchmark.png"
+<img src="/assets/img/life_satisfaction_benchmark.png" alt="Diagram highlighting the benchmarking step in a life-satisfaction or strategy framework"
      style="display: block; margin-left: auto; margin-right: auto; width: 75%;" /> 
 
 The overlooked gem here is the correlation between life satisfaction and measurable life aspects (like net income, number of friendships, etc.), effectively a mathematical model of life satisfaction. This allows for an objective assessment of life based on easily-quantified factors, as opposed to the subjective scoring suggested in the article.  

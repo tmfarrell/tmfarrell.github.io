@@ -1798,3 +1798,13 @@ figcaption {
     font-size: 0.85rem !important;
   }
 }
+
+
+/* Section and homepage titles (one visible h1 per page) */
+.page-title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 1.8rem;
+  margin: 1.4rem 0 1rem;
+  letter-spacing: -0.02em;
+}
