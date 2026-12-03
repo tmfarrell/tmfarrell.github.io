@@ -16,9 +16,9 @@ This file expands the writing and reading lists in /llms.txt with longer excerpt
 - [Reading]({{ "/reading/" | absolute_url }}): Notes on books and articles.
 - [Portfolio]({{ "/building/" | absolute_url }}): Projects at the intersection of bio/health and data/AI.
 - [Resume]({{ "/resume/" | absolute_url }}): Senior Product Manager specializing in data, AI, and ML products for bio, health, and medicine.
-- [All writing]({{ "/archive/" | absolute_url }}): Full writing archive.
-- [All reading]({{ "/reading/archive/" | absolute_url }}): Full reading-notes archive.
-- [All projects]({{ "/building/archive/" | absolute_url }}): Full portfolio archive.
+- [More writing]({{ "/archive/" | absolute_url }}): Full writing archive.
+- [More reading]({{ "/reading/archive/" | absolute_url }}): Full reading-notes archive.
+- [More portfolio]({{ "/building/archive/" | absolute_url }}): Full portfolio archive.
 
 ## Writing
 

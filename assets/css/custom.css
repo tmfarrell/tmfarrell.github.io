@@ -296,10 +296,13 @@ ul.post-list,
 
 /* ── Tag Filter Component ── */
 
-/* Trigger row — right-aligned on desktop */
+/* Title and Filters share one row; title lines up with the list dates */
 .filter-trigger-row {
   display: flex;
-  justify-content: flex-end;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.4rem 0 0;
 }
 
 /* Collapsed trigger */
@@ -307,6 +310,7 @@ ul.post-list,
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
+  margin-top: 0.15rem;
   height: 1.75rem;
   padding: 0 0.7rem;
   background: var(--bg);
@@ -1325,22 +1329,17 @@ a.post-item-header:focus-visible {
     padding: 1.25rem 0.5rem;
   }
   
-  /* Center and space list content evenly */
   .w > ul {
     padding: 0 !important;
     margin: 0 auto !important;
-    max-width: calc(100% - 1rem); /* Leave small margin on sides */
-    text-align: center;
   }
-  
-  /* Center list items with consistent spacing */
+
   .w > ul li,
   .post-list-item,
   .portfolio-list-item {
     text-align: left;
     margin: 0.3rem auto;
     padding: 0;
-    padding-left: 20px; 
     max-width: 100%;
   }
 }
@@ -1350,9 +1349,6 @@ a.post-item-header:focus-visible {
     padding: 2rem 0.25rem; /* Very minimal side padding */
   }
   
-  .w > ul {
-    max-width: calc(100% - 0.5rem);
-  }
 
 }
 
@@ -1808,3 +1804,18 @@ figcaption {
   margin: 1.4rem 0 1rem;
   letter-spacing: -0.02em;
 }
+
+/* List pages use the same column as the about page, with no extra list indent. */
+ul.post-list,
+ul.portfolio-list {
+  padding-left: 0;
+  margin-top: 0.85rem;
+}
+
+.filter-trigger-row .page-title {
+  margin: 0;
+  padding-left: 0;
+  padding-bottom: 0.55rem;
+  line-height: 1.15;
+}
+
