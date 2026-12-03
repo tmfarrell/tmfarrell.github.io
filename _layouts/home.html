@@ -4,8 +4,7 @@ layout: default
 
 {% include site_header.html active="write" %}
 
-<h1 class="page-title">{{ page.title }}</h1>
-
+<div class="page">
 {%- assign writing_posts = site.categories.writing -%}
 {%- if writing_posts.size > 5 -%}
   {%- assign limit = 5 -%}
@@ -18,3 +17,4 @@ layout: default
 {% include post_list.html category="writing" limit=limit show_more=show_more show_more_url="/archive/" show_more_text="More..." %}
 
 {{ content }}
+</div>
